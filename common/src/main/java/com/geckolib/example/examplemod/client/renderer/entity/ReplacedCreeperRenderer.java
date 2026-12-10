@@ -28,7 +28,7 @@ public class ReplacedCreeperRenderer<R extends CreeperRenderState & GeoRenderSta
 
         float swellFactor = renderPassInfo.renderState().swelling;
         float swellMod = 1 + Mth.sin(swellFactor * 100f) * swellFactor * 0.01f;
-        swellFactor = (float)Math.pow(Mth.clamp(swellFactor, 0f, 1f), 3);
+        swellFactor = (float)Math.pow(Math.clamp(swellFactor, 0f, 1f), 3);
         float horizontalSwell = (1 + swellFactor * 0.4f) * swellMod;
         float verticalSwell = (1 + swellFactor * 0.1f) / swellMod;
 
@@ -43,7 +43,7 @@ public class ReplacedCreeperRenderer<R extends CreeperRenderState & GeoRenderSta
 	protected float getSwellOverlay(Creeper entity, float u) {
 		float swell = entity.getSwelling(u);
 
-		return (int) (swell * 10.0F) % 2 == 0 ? 0.0F : Mth.clamp(swell, 0.5F, 1.0F);
+		return (int) (swell * 10.0F) % 2 == 0 ? 0.0F : Math.clamp(swell, 0.5F, 1.0F);
 	}
 
     @Override
