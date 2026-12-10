@@ -13,9 +13,9 @@
 
 # Fabric
     fabric                          = "0.20.1"
-    fabric-range                    = ">=0.20"
+    fabric-range                    = "0.20"
     fabric-api                      = "0.169.2+26.4"
-    fabric-api-range                = ">=0.169.2+26.4"
+    fabric-api-range                = "0.169.2+26.4"
 
 # Forge
     forge                           = "67.0.0"
